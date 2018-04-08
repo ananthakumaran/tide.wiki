@@ -22,7 +22,7 @@ Before filing your issue, you should run the CLI tools and check that their beha
 
 For instance, tide reports an error at `import { foo } from "library"` that says it cannot find "library". In your mind tide should not be reporting an error there. Ok, so you run `tsc` from the command line. If it does also report that it cannot find "library", then the problem is not with tide but with your TypeScript configuration.
 
-### The Problem does not Belong Elsewhere
+### How to Determine Which Project the Problem Belongs to?
 
 Usually people using tide are dealing with three related projects:
 
