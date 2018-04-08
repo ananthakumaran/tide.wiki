@@ -1,8 +1,8 @@
 Prior to filing an issue, we ask you to go through a checklist. This document explains the rationale for the checklist and how to interpret the results of tests we ask you to perform.
 
-### Use the latest version of tide
+### Use the Latest Version of the Relevant Packages
 
-The latest version of tide may have the necessary fix for the problem you encountered. If the problem goes away when you use the latest version, then there is nothing for us to fix.
+The latest version of tide may have the necessary fix for the problem you encountered. Therefore, you should upgrade the relevant Emacs packages to their latest version. You can get from MELPA the latest version of [tide](https://melpa.org/#/tide) and [`typescript-mode`](https://melpa.org/#/typescript-mode). If the problem goes away when you use the latest version, then there is nothing for us to fix. 
 
 ### Try `M-x tide-restart-server`
 
