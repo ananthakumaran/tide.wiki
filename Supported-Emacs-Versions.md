@@ -4,7 +4,7 @@ On the one hand, tide should not require users to run the very latest version of
 
 An "active LTS" is one that has not yet reached end-of-life.
 
-As of 2018-12-21, the latest two active LTS versions of Ubuntu are 18.04 and 16.04, and there is only one latest active LTS of Debian: 8. So:
+As of 2020-03-19, the latest two active LTS versions of Ubuntu are 18.04 and 16.04, and there is only one latest active LTS of Debian: 8. So:
 
 - Ubuntu 18.04: 25.2
 - Ubuntu 16.04: 24.5
